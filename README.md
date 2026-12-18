@@ -11,6 +11,8 @@
 
 The original question paper is kept in [`QUESTION_PAPER.md`](QUESTION_PAPER.md).
 
+A complete project report with all screenshots is available as [`SSED-Set-A-Report-Paras-Jain.pdf`](SSED-Set-A-Report-Paras-Jain.pdf) (source: [`REPORT.html`](REPORT.html)).
+
 ---
 
 ## 1. Overview
